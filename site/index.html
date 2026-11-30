@@ -9,14 +9,24 @@
   body { font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; max-width: 640px; margin: 0 auto; padding: 32px 16px; }
   h1 { font-size: 1.6rem; }
   h2 { font-size: 1.1rem; margin-top: 1.8rem; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 48px; height: 48px; }
+  header h1 { margin: 0; }
+  .updated { opacity: 0.7; font-size: 0.9rem; margin-top: 4px; }
 </style>
 </head>
 <body>
-<h1>Juicebar Privacy Policy</h1>
-<p>Nothing leaves your PC unless you choose to send a report. Juicebar has no accounts and doesn't track you.</p>
+<header>
+  <img src="data:image/png;base64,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" alt="">
+  <div>
+    <h1>Juicebar Privacy Policy</h1>
+    <div class="updated">Last updated 30 November 2026, for Juicebar 1.1</div>
+  </div>
+</header>
+<p>Nothing leaves your PC unless you choose to send a report. Juicebar has no accounts and doesn't track you. If you add a calendar link for meeting warnings, Juicebar downloads that calendar, and sends nothing about you or your devices.</p>
 
 <h2>What Juicebar stores</h2>
-<p>On your PC only: your settings, your devices' names, their battery history and connected time for the last 30 days, a daily total of battery use for each device until you remove that device, any error Juicebar last hit, the reply address you gave for reports if you gave one, and a record that you've bought Juicebar Pro if you have. Uninstalling Juicebar removes all of it. If you export your history to a file, that file is yours and stays where you saved it.</p>
+<p>On your PC only: your settings, your devices' names, their battery history and connected time for the last 30 days, a daily total of battery use for each device until you remove that device, a daily reading of this PC's battery capacity (for up to three years, partly copied from Windows' own battery report), what Juicebar learns about each battery to estimate it more closely (how quickly it moves between the levels it reports, and for devices that report it, how long it takes to drain through a range of voltages), for this PC how much power it draws on battery and how far off time-left estimates turned out (see below), any calendar links you added, any error Juicebar last hit, the reply address you gave for reports if you gave one, and a record that you've bought Juicebar Pro if you have. You can open the folder it's kept in, delete your battery history, or delete all of it, from Settings &gt; About in Juicebar. Uninstalling Juicebar also removes all of it. If you export your history to a file, that file is yours and stays where you saved it.</p>
 
 <h2>What Juicebar sends</h2>
 <p>Nothing by itself. There's no account, no background tracking, no analytics and no advertising. Data leaves your PC in only two cases, and both are your choice:</p>
@@ -26,11 +36,22 @@
 </ul>
 <p>Before sending, Juicebar removes your Windows user name, email addresses and part of each Bluetooth address. Reports are emailed to the developer through <a href="https://www.emailjs.com/legal/privacy-policy/">EmailJS</a>, an email sending service, and then sit in the developer's email inbox. As with any internet connection, EmailJS sees your IP address when a report arrives. Reports are used only to fix problems and improve device support, and are never shared or sold. To have a report deleted, email the address below.</p>
 
+<h2>Time left on this PC</h2>
+<p>To say how long this PC's battery will really last, Juicebar learns how much power it draws while on battery. With "Learn from the apps I use" on (it is unless you turn it off), it also notes which apps have a window open and which one is in front: their program names, such as "chrome", their own names, such as "Google Chrome", and where each program is installed, to show its icon. It never reads window titles, what's in a window or anything you type. What it keeps is a short summary: each app's name and program, how much power it adds on average, and how long it's been open on battery. That stays on your PC, isn't included in reports, and is deleted with your battery history. Turning the option off deletes the app names straight away.</p>
+
+<h2>Calendars</h2>
+<p>Meeting warnings are part of Juicebar Pro and off until you turn them on and add a calendar link. Juicebar then downloads that calendar about every 15 minutes, directly from where it's published, such as Google or Microsoft, to read the times and titles of your meetings in the next day. It sends nothing to them except the request itself, which like any internet connection shows them your IP address. Meetings are only read in memory and aren't saved. The links stay in Juicebar's settings on your PC and are never included in reports or logs. Remove a link to stop the downloads.</p>
+
 <h2>Bluetooth</h2>
 <p>Juicebar reads battery information from your paired devices. While AirPods or Beats are connected, it also listens for the status they broadcast nearby, to show their left, right and case levels. These broadcasts are used only on your PC, at that moment, and aren't saved except as your own device's battery level.</p>
+<p>If you turn on experimental devices, Juicebar also asks connected Galaxy Buds, Sony, Bose and Nothing earbuds and headphones for their left, right and case levels, over the same private channel their own apps use. It only asks for battery levels and never changes a setting.</p>
+<p>If you turn on experimental devices, Juicebar also asks a paired phone, such as an iPhone, for its battery level about every 10 minutes, using the standard Bluetooth battery service. Only the level is read.</p>
+
+<h2>Battery backups</h2>
+<p>If a battery backup (UPS) is plugged into your PC over USB, Juicebar reads its charge and status from Windows, to show it and to tell you about a power cut. That stays on your PC.</p>
 
 <h2>Purchases</h2>
-<p>Juicebar is free while it's being tested. If a paid add-on is offered later, it will be sold through the Microsoft Store. Microsoft handles the purchase, under the Microsoft Privacy Statement. Juicebar only asks the Store whether it's owned, and never sees your payment details.</p>
+<p>Juicebar Pro is an optional one-time purchase, sold through the Microsoft Store. Microsoft handles the purchase, under the Microsoft Privacy Statement. Juicebar only asks the Store whether Pro is owned, and never sees your payment details.</p>
 
 <h2>Microsoft's own reports</h2>
 <p>Windows and the Microsoft Store may give developers crash statistics from people who allow that in Windows' diagnostic settings. That's controlled by Windows, not by Juicebar.</p>
